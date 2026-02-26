@@ -92,10 +92,16 @@ streamlit run app.py
 ### How to Use
 Open the local URL provided by Streamlit in your browser (usually http://localhost:8501).
 Use the Sidebar to select which database you want to interact with. You can also view the active database schema here.
-In the chat input, type a prompt. Examples:
-"Show me the top 5 highest-selling products."
-"Create a new table called 'employees' with id, name, and salary columns, and insert 3 dummy records."
-"How many users signed up last month?"
+In the chat input, type a prompt. 
+```Examples:
+Show me the top 5 highest-selling products.
+```
+```
+Create a new table called 'employees' with id, name, and salary columns, and insert 3 dummy records.
+```
+```
+How many users signed up last month?
+```
 The AI will generate the SQL, execute it, and display the result table or execution success message in the chat!
 Use the " Clear Chat History" button in the sidebar to reset the conversation.
 
