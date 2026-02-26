@@ -36,12 +36,14 @@ cd ai-sql-copilot
 ```
 ### 2. Create and activate a Virtual Environment
 It is highly recommended to use a virtual environment to manage dependencies.
-```bash
- Create virtual environment
- 
-python -m venv venv
 
+Create virtual environment
+ ```bash
+python -m venv venv
+```
  Activate (Windows)
+```bash
+
 venv\Scripts\activate
 ```
 # Activate (macOS/Linux)
