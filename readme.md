@@ -88,6 +88,7 @@ code
 streamlit run app.py
 ```
 (Note: If your main Python file is named something else, replace app.py with your file's name).
+![alt text](screenshot1.png)
 ### How to Use
 Open the local URL provided by Streamlit in your browser (usually http://localhost:8501).
 Use the Sidebar to select which database you want to interact with. You can also view the active database schema here.
@@ -97,5 +98,7 @@ In the chat input, type a prompt. Examples:
 "How many users signed up last month?"
 The AI will generate the SQL, execute it, and display the result table or execution success message in the chat!
 Use the " Clear Chat History" button in the sidebar to reset the conversation.
+
+
 ### Disclaimer
 Use with caution! This application executes AI-generated SQL directly against the connected databases. It is highly recommended to use this with test or dummy databases, or ensure the database user credentials provided in the .env file have strict, limited permissions (e.g., Read-Only access if you don't intend to modify data) to prevent accidental data loss.
