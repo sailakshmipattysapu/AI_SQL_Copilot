@@ -30,30 +30,35 @@ Before running this project, ensure you have the following installed:
 Follow these steps to run the project locally on your machine.
 
 ### 1. Clone the repository
-
+```bash
 git clone https://github.com/YourUsername/ai-sql-copilot.git
 cd ai-sql-copilot
+```
 ### 2. Create and activate a Virtual Environment
 It is highly recommended to use a virtual environment to manage dependencies.
-
+```bash
  Create virtual environment
+ 
 python -m venv venv
 
  Activate (Windows)
 venv\Scripts\activate
-
+```
 # Activate (macOS/Linux)
+```bash
 source venv/bin/activate
+```
 ### 3. Install Dependencies
 code
-Bash
+```Bash
 pip install -r requirements.txt
+```
 ### 4. Setup Environment Variables
 This project requires database credentials and an API key to function.
 Create a file named .env in the root directory.
 Add your MySQL credentials and Gemini API key. Use the format below:
 code
-Ini
+```Ini
 # Google Gemini API Key
 GEMINI_API_KEY=your_gemini_api_key_here
 
@@ -74,12 +79,14 @@ DB3_USER=root
 DB3_PASS=your_db_password
 DB3_HOST=localhost
 DB3_NAME=inventory_db
+```
  Note: NEVER commit your .env file to GitHub. Ensure .env is listed in your .gitignore file.
 ### 5. Run the Application
 Start the Streamlit server:
 code
-Bash
+```Bash
 streamlit run app.py
+```
 (Note: If your main Python file is named something else, replace app.py with your file's name).
 ### How to Use
 Open the local URL provided by Streamlit in your browser (usually http://localhost:8501).
