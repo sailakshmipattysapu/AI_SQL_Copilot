@@ -30,13 +30,12 @@ Before running this project, ensure you have the following installed:
 Follow these steps to run the project locally on your machine.
 
 ### 1. Clone the repository
-```bash
+
 git clone https://github.com/YourUsername/ai-sql-copilot.git
 cd ai-sql-copilot
 ### 2. Create and activate a Virtual Environment
 It is highly recommended to use a virtual environment to manage dependencies.
-code
-Bash
+
  Create virtual environment
 python -m venv venv
 
@@ -75,14 +74,14 @@ DB3_USER=root
 DB3_PASS=your_db_password
 DB3_HOST=localhost
 DB3_NAME=inventory_db
-⚠️ Note: NEVER commit your .env file to GitHub. Ensure .env is listed in your .gitignore file.
+ Note: NEVER commit your .env file to GitHub. Ensure .env is listed in your .gitignore file.
 ### 5. Run the Application
 Start the Streamlit server:
 code
 Bash
 streamlit run app.py
 (Note: If your main Python file is named something else, replace app.py with your file's name).
-💡 How to Use
+### How to Use
 Open the local URL provided by Streamlit in your browser (usually http://localhost:8501).
 Use the Sidebar to select which database you want to interact with. You can also view the active database schema here.
 In the chat input, type a prompt. Examples:
@@ -90,6 +89,6 @@ In the chat input, type a prompt. Examples:
 "Create a new table called 'employees' with id, name, and salary columns, and insert 3 dummy records."
 "How many users signed up last month?"
 The AI will generate the SQL, execute it, and display the result table or execution success message in the chat!
-Use the "🗑️ Clear Chat History" button in the sidebar to reset the conversation.
-⚠️ Disclaimer
+Use the " Clear Chat History" button in the sidebar to reset the conversation.
+### Disclaimer
 Use with caution! This application executes AI-generated SQL directly against the connected databases. It is highly recommended to use this with test or dummy databases, or ensure the database user credentials provided in the .env file have strict, limited permissions (e.g., Read-Only access if you don't intend to modify data) to prevent accidental data loss.
