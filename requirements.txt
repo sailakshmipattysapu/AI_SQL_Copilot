@@ -1,0 +1,6 @@
+ streamlit
+ sqlalchemy
+ panda
+ python-dotenv
+ pymysql
+ google-generativeai
